@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 880 236" width="880" height="236" role="img" aria-label="GitHub stats">
+<defs>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".28"/></pattern>
+<linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#e11d2e" stop-opacity="0"/><stop offset=".5" stop-color="#ff4655"/><stop offset="1" stop-color="#e11d2e" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect width="880" height="236" rx="14"/></clipPath>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#7a0f1a"/><stop offset="1" stop-color="#ff4655"/></linearGradient>
+</defs>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SF Mono',Menlo,monospace}
+.lab{font-size:11px;letter-spacing:3px;fill:#8a8592}
+.sweep{animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{0%,100%{transform:translateX(-30%)}50%{transform:translateX(30%)}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+.row{opacity:0;animation:in .6s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.2s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes grow{to{transform:scaleX(1)}}
+
+</style>
+<g clip-path="url(#card)">
+<rect width="880" height="236" fill="#0e0e14"/>
+<text x="26" y="34" class="lab"><tspan fill="#ff4655">01</tspan> // DOSSIER</text><circle class="pulse" cx="850" cy="30" r="3.5" fill="#ff4655"/><line x1="26" y1="48" x2="854" y2="48" stroke="#2b1217"/><g class="row" style="animation-delay:0.00s"><text x="26" y="82" font-size="12" letter-spacing="2" fill="#8a8592">PUBLIC REPOS</text><line x1="212" y1="78" x2="330" y2="78" stroke="#2b1217" stroke-dasharray="2 5"/><text x="398" y="82" font-size="16" font-weight="700" fill="#ece7e1" text-anchor="end">11</text></g><g class="row" style="animation-delay:0.12s"><text x="26" y="112" font-size="12" letter-spacing="2" fill="#8a8592">STARS EARNED</text><line x1="212" y1="108" x2="330" y2="108" stroke="#2b1217" stroke-dasharray="2 5"/><text x="398" y="112" font-size="16" font-weight="700" fill="#ece7e1" text-anchor="end">1</text></g><g class="row" style="animation-delay:0.24s"><text x="26" y="142" font-size="12" letter-spacing="2" fill="#8a8592">FOLLOWERS</text><line x1="212" y1="138" x2="330" y2="138" stroke="#2b1217" stroke-dasharray="2 5"/><text x="398" y="142" font-size="16" font-weight="700" fill="#ece7e1" text-anchor="end">11</text></g><g class="row" style="animation-delay:0.36s"><text x="26" y="172" font-size="12" letter-spacing="2" fill="#8a8592">CONTRIBUTIONS / YR</text><line x1="212" y1="168" x2="330" y2="168" stroke="#2b1217" stroke-dasharray="2 5"/><text x="398" y="172" font-size="16" font-weight="700" fill="#ece7e1" text-anchor="end">25</text></g><g class="row" style="animation-delay:0.48s"><text x="26" y="202" font-size="12" letter-spacing="2" fill="#8a8592">ON GITHUB SINCE</text><line x1="212" y1="198" x2="330" y2="198" stroke="#2b1217" stroke-dasharray="2 5"/><text x="398" y="202" font-size="16" font-weight="700" fill="#ece7e1" text-anchor="end">2021</text></g><line x1="434" y1="64" x2="434" y2="212" stroke="#2b1217"/><text x="470" y="76" class="lab" font-size="10">MOST USED LANGUAGES</text><text x="470" y="107" font-size="12" fill="#ece7e1">Python</text><rect x="598" y="98" width="172" height="10" rx="5" fill="#17171e"/><rect class="bar" x="598" y="98" width="172" height="10" rx="5" fill="url(#bar)" style="animation-delay:0.20s"/><text x="782" y="107" font-size="11" fill="#8a8592">57.1%</text><text x="470" y="133" font-size="12" fill="#ece7e1">TypeScript</text><rect x="598" y="124" width="172" height="10" rx="5" fill="#17171e"/><rect class="bar" x="598" y="124" width="89.827" height="10" rx="5" fill="url(#bar)" style="animation-delay:0.35s"/><text x="782" y="133" font-size="11" fill="#8a8592">29.8%</text><text x="470" y="159" font-size="12" fill="#ece7e1">CSS</text><rect x="598" y="150" width="172" height="10" rx="5" fill="#17171e"/><rect class="bar" x="598" y="150" width="13.5502" height="10" rx="5" fill="url(#bar)" style="animation-delay:0.50s"/><text x="782" y="159" font-size="11" fill="#8a8592">4.5%</text><text x="470" y="185" font-size="12" fill="#ece7e1">JavaScript</text><rect x="598" y="176" width="172" height="10" rx="5" fill="#17171e"/><rect class="bar" x="598" y="176" width="9.6544" height="10" rx="5" fill="url(#bar)" style="animation-delay:0.65s"/><text x="782" y="185" font-size="11" fill="#8a8592">3.2%</text><text x="470" y="211" font-size="12" fill="#ece7e1">Jupyter Notebook</text><rect x="598" y="202" width="172" height="10" rx="5" fill="#17171e"/><rect class="bar" x="598" y="202" width="9.0635" height="10" rx="5" fill="url(#bar)" style="animation-delay:0.80s"/><text x="782" y="211" font-size="11" fill="#8a8592">3.0%</text>
+<rect width="880" height="236" fill="url(#scan)"/>
+<rect class="sweep" x="0" y="0" width="880" height="2" fill="url(#edge)"/>
+</g>
+<rect x=".75" y=".75" width="878.5" height="234.5" rx="13.5" fill="none" stroke="#2b1217" stroke-width="1.5"/>
+</svg>
